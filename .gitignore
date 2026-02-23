@@ -1,0 +1,17 @@
+# General
+.DS_Store
+Thumbs.db
+
+# Project specific
+logs/
+*.log
+tmp/
+temp/
+
+# PHP
+vendor/
+.phpunit.result.cache
+
+# Development tools
+.vscode/
+.idea/
